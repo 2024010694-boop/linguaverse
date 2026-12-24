@@ -1,0 +1,354 @@
+{
+  "cn": {
+    "name": "中国大陆",
+    "lessons": [
+      {
+        "title": "汉字与量词",
+        "text": "一本书、三张纸；量词通常位于数词和名词之间。"
+      },
+      {
+        "title": "古典文学",
+        "text": "《论语》以语录体记录孔子及弟子言论；阅读时区分原文与后世注释。"
+      },
+      {
+        "title": "数字经济",
+        "text": "算力=computing power；数据治理=data governance"
+      }
+    ],
+    "resource": "中国国家图书馆",
+    "url": "https://www.nlc.cn/",
+    "question": "三__书",
+    "answer": "本",
+    "distractor": "张"
+  },
+  "tw": {
+    "name": "中国台湾",
+    "lessons": [
+      {
+        "title": "繁简转换",
+        "text": "學習对应学习，圖書館对应图书馆；转换并非总是一对一。"
+      },
+      {
+        "title": "台湾文学",
+        "text": "赖和的《一杆称仔》可用于讨论殖民时期社会与叙事视角。"
+      },
+      {
+        "title": "半导体",
+        "text": "晶圓=晶圆；製程=制程"
+      }
+    ],
+    "resource": "国立台湾文学馆",
+    "url": "https://www.nmtl.gov.tw/",
+    "question": "學習的简体写法",
+    "answer": "学习",
+    "distractor": "学習"
+  },
+  "hk": {
+    "name": "中国香港",
+    "lessons": [
+      {
+        "title": "粤语与普通话",
+        "text": "粤语口语「唔该」可用于请求或致谢，普通话依语境用请或谢谢。"
+      },
+      {
+        "title": "香港文学",
+        "text": "西西《我城》可用于讨论城市空间与日常生活。"
+      },
+      {
+        "title": "金融",
+        "text": "招股章程=prospectus；结算=settlement"
+      }
+    ],
+    "resource": "香港公共图书馆",
+    "url": "https://www.hkpl.gov.hk/",
+    "question": "唔该可用于",
+    "answer": "请求",
+    "distractor": "表示过去时"
+  },
+  "mo": {
+    "name": "中国澳门",
+    "lessons": [
+      {
+        "title": "中葡双语",
+        "text": "请出示证件：Por favor, apresente o documento. 注意礼貌表达。"
+      },
+      {
+        "title": "文化交流",
+        "text": "澳门历史城区可作为中葡建筑文化比较的主题。"
+      },
+      {
+        "title": "旅游",
+        "text": "预订=reserva；入住=check-in"
+      }
+    ],
+    "resource": "澳门公共图书馆",
+    "url": "https://www.library.gov.mo/",
+    "question": "reserva 对应",
+    "answer": "预订",
+    "distractor": "退税"
+  },
+  "kr": {
+    "name": "韩国",
+    "lessons": [
+      {
+        "title": "中韩语序",
+        "text": "我吃饭对应 저는 밥을 먹어요。汉语常用主谓宾，韩语常用主宾谓。"
+      },
+      {
+        "title": "韩国汉学",
+        "text": "朝鲜时代汉文笔谈可用于研究东亚书面交际。"
+      },
+      {
+        "title": "美妆贸易",
+        "text": "成分=성분；保质期=유통기한（具体标签须区分使用期限）"
+      }
+    ],
+    "resource": "韩国国立中央图书馆",
+    "url": "https://www.nl.go.kr/",
+    "question": "성분 对应",
+    "answer": "成分",
+    "distractor": "价格"
+  },
+  "jp": {
+    "name": "日本",
+    "lessons": [
+      {
+        "title": "汉字同形异义",
+        "text": "日语「手紙」是信件，现代汉语手纸通常指卫生纸。"
+      },
+      {
+        "title": "汉文训读",
+        "text": "训读借助返读等方法按日语语序理解汉文。"
+      },
+      {
+        "title": "游戏本地化",
+        "text": "存档=セーブ；任务=クエスト"
+      }
+    ],
+    "resource": "青空文库",
+    "url": "https://www.aozora.gr.jp/",
+    "question": "日语手紙是",
+    "answer": "信件",
+    "distractor": "卫生纸"
+  },
+  "sg": {
+    "name": "新加坡",
+    "lessons": [
+      {
+        "title": "双语交际",
+        "text": "请问您方便开会吗？对应 Would you be available for a meeting? 注意礼貌程度。"
+      },
+      {
+        "title": "华文文学",
+        "text": "英培安的作品可作为新加坡华文文学与城市经验研究入口。"
+      },
+      {
+        "title": "金融科技",
+        "text": "跨境支付=cross-border payment；合规=compliance"
+      }
+    ],
+    "resource": "新加坡国家图书馆管理局",
+    "url": "https://www.nlb.gov.sg/",
+    "question": "compliance 对应",
+    "answer": "合规",
+    "distractor": "汇率"
+  },
+  "my": {
+    "name": "马来西亚",
+    "lessons": [
+      {
+        "title": "中马交际",
+        "text": "谢谢对应 terima kasih；学习区分华语书面语和地方口语。"
+      },
+      {
+        "title": "马华文学",
+        "text": "黄锦树的作品可用于讨论马华文学中的语言与身份。"
+      },
+      {
+        "title": "国际贸易",
+        "text": "出口=eksport；进口=import"
+      }
+    ],
+    "resource": "马来西亚国家图书馆",
+    "url": "https://www.pnm.gov.my/",
+    "question": "eksport 对应",
+    "answer": "出口",
+    "distractor": "进口"
+  },
+  "it": {
+    "name": "意大利",
+    "lessons": [
+      {
+        "title": "中意交际",
+        "text": "您好对应 Buongiorno；正式场合注意称呼与礼貌。"
+      },
+      {
+        "title": "比较文学",
+        "text": "但丁《神曲》可与中国古典游历叙事比较，但不预设影响关系。"
+      },
+      {
+        "title": "设计",
+        "text": "面料=tessuto；样品=campione"
+      }
+    ],
+    "resource": "Liber Liber",
+    "url": "https://www.liberliber.it/",
+    "question": "tessuto 对应",
+    "answer": "面料",
+    "distractor": "订单"
+  },
+  "fr": {
+    "name": "法国",
+    "lessons": [
+      {
+        "title": "中法语法",
+        "text": "汉语名词通常没有法语式阴阳性变化；一个学生不必标记性别。"
+      },
+      {
+        "title": "比较文学",
+        "text": "巴尔扎克的《人间喜剧》可与中国社会小说比较人物网络。"
+      },
+      {
+        "title": "艺术",
+        "text": "展览=exposition；策展=commissariat d’exposition"
+      }
+    ],
+    "resource": "法国国家图书馆数字馆",
+    "url": "https://gallica.bnf.fr/",
+    "question": "exposition 对应",
+    "answer": "展览",
+    "distractor": "合同"
+  },
+  "gb": {
+    "name": "英国",
+    "lessons": [
+      {
+        "title": "学术汉语",
+        "text": "研究表明可译为 research suggests；避免把相关性写成因果关系。"
+      },
+      {
+        "title": "比较文学",
+        "text": "莎士比亚戏剧可与中国戏曲比较舞台语言与人物塑造。"
+      },
+      {
+        "title": "国际传播",
+        "text": "新闻稿=press release；事实核查=fact-checking"
+      }
+    ],
+    "resource": "英国图书馆",
+    "url": "https://www.bl.uk/",
+    "question": "fact-checking 对应",
+    "answer": "事实核查",
+    "distractor": "广告"
+  },
+  "de": {
+    "name": "德国",
+    "lessons": [
+      {
+        "title": "德汉语法",
+        "text": "德语名词有格与性，汉语名词通常无此类屈折；用语序和介词表达关系。"
+      },
+      {
+        "title": "德国汉学",
+        "text": "可从卫礼贤的《易经》德译研究经典翻译与解释。"
+      },
+      {
+        "title": "汽车制造",
+        "text": "供应链=Lieferkette；质量控制=Qualitätskontrolle"
+      }
+    ],
+    "resource": "德国国家图书馆",
+    "url": "https://www.dnb.de/",
+    "question": "Lieferkette 对应",
+    "answer": "供应链",
+    "distractor": "生产线"
+  },
+  "us": {
+    "name": "美国",
+    "lessons": [
+      {
+        "title": "中文语用",
+        "text": "Could you… 常用于委婉请求，汉语可用「能不能麻烦您……」。"
+      },
+      {
+        "title": "中国研究",
+        "text": "比较《红楼梦》英译时可关注称谓和人物关系。"
+      },
+      {
+        "title": "人工智能",
+        "text": "训练数据=training data；推理=inference"
+      }
+    ],
+    "resource": "美国国会图书馆",
+    "url": "https://www.loc.gov/",
+    "question": "inference 在AI中对应",
+    "answer": "推理",
+    "distractor": "训练"
+  },
+  "mn": {
+    "name": "蒙古国",
+    "lessons": [
+      {
+        "title": "蒙汉翻译",
+        "text": "谢谢对应 баярлалаа；汉语和蒙古语常见基本语序不同。"
+      },
+      {
+        "title": "历史语言学",
+        "text": "《蒙古秘史》可用于研究汉字音写与历史翻译，须区分版本。"
+      },
+      {
+        "title": "矿业",
+        "text": "铜=зэс；煤=нүүрс"
+      }
+    ],
+    "resource": "蒙古国立大学",
+    "url": "https://www.num.edu.mn/",
+    "question": "зэс 对应",
+    "answer": "铜",
+    "distractor": "煤"
+  },
+  "th": {
+    "name": "泰国",
+    "lessons": [
+      {
+        "title": "中泰交际",
+        "text": "谢谢对应 ขอบคุณ；礼貌语尾随说话者及场合变化。"
+      },
+      {
+        "title": "文化交流",
+        "text": "可比较泰国宋干节与中国节庆中的家庭及公共仪式。"
+      },
+      {
+        "title": "旅游",
+        "text": "酒店=โรงแรม；机场=สนามบิน"
+      }
+    ],
+    "resource": "朱拉隆功大学",
+    "url": "https://www.chula.ac.th/",
+    "question": "โรงแรม 对应",
+    "answer": "酒店",
+    "distractor": "机场"
+  },
+  "vn": {
+    "name": "越南",
+    "lessons": [
+      {
+        "title": "汉越词",
+        "text": "文化对应 văn hóa；汉越词与现代汉语词义不一定完全相同。"
+      },
+      {
+        "title": "文字研究",
+        "text": "汉喃文献研究须区分汉字与喃字及具体历史版本。"
+      },
+      {
+        "title": "制造业",
+        "text": "工厂=nhà máy；订单=đơn hàng"
+      }
+    ],
+    "resource": "越南国家图书馆",
+    "url": "https://nlv.gov.vn/",
+    "question": "đơn hàng 对应",
+    "answer": "订单",
+    "distractor": "工厂"
+  }
+}
